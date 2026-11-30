@@ -6,6 +6,11 @@
   "season": 2026,
   "actor": "gamma@fantazone.test",
   "requestedAt": "2026-11-30T16:03:12.776Z",
-  "status": "pending",
-  "marketId": "market-46457067452"
+  "status": "applied",
+  "marketId": "market-46457067452",
+  "result": {
+    "marketId": "market-46457067452",
+    "marketStatus": 1,
+    "processedAt": "2026-11-30T16:03:16.738Z"
+  }
 }
